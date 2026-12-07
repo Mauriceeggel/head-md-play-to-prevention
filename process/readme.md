@@ -11,6 +11,8 @@ Each entry is dated and arranged in reverse chronological order.
 
 ## Entries
 
+- [26-12-07 Prototype](26-12-07/readme.md)
+- [26-11-17 Talking to Robots](26-11-24/readme.md)
 - [26.11.24 - Game Design](26-11-24/readme.md)
 - [Working Project Definition](26-11-17/working-project-definition.md)
 - [26.11.17 - Project Clarification](26-11-17/readme.md)
