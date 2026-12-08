@@ -82,6 +82,8 @@ This setup should be in place from the start, before the first choice.
 - St-Christophe asked the opposite: can we control time with the clock? We need to choose: either it becomes a real mechanic, or it should stop looking clickable.
 - Is the Contacts page needed? It could actually help show how the characters are connected.
 
+# Gameloop
+
 ```mermaid
 flowchart TD
     A["<b>1. NOTIFICATION</b><br>lock screen, the clock moves forward, a message comes in"]
