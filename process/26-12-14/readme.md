@@ -37,4 +37,17 @@
 
     - In the second case, Léa admits her fault, and Lucas calls us killjoys. Léa feels regret and begins to question things; she deletes the video, but it’s too late, Lucas has already made a meme.
 
-5.  
+5.  Two possible choices:
+
+    - Reprimand Lucas and ask him to delete the meme. This leads to one possible ending for the MVP.
+
+    - Laugh along and lean into the joke, then receive a notification from Camille asking if you’ve received the video.
+
+
+# Distribution of tasks
+
+### Aya → Visuel
+
+### Raimundo → Chat / compilage
+
+### Maurice → Sound
