@@ -12,11 +12,29 @@
 
 # Proto Crash Test **Script**
 
-1. Black screens | Clock | **Notification**
+### <u>In the future, this script will serve to outline the key stages of our MVP.</u>
 
-2. Tap the notification → the page turns → enter the conversation with Camille
-    - The notification defines 1. the relationship with Camille 2. the party
-    - In the conversation, our character talks about the party and the karaoke
+1. Black screens | Clock | **Notification** → Camille wrote to us to say that she accidentally took our airpods at Lea's birthday party.
 
-3. 
+    - The notification defines :
+        1. the relationship with Camille (classmate) 
+        2. the birthday party
 
+2. Tap the notification → the page turns → enter the conversation with Camille.
+    - In the conversation, our character thanks Camille and mention the party and the karaoke as well.
+
+3. Two variations:
+
+    1. During the conversation, a notification from the group appears → "Feel like doing something this weekend ? (football ?)"
+
+    2. Screens → Notification → Group, plus a video of Camille singing
+
+4. The video has been sent to the group. (The video of Camille singing during the karaoke at Léa's birthday party)
+
+    - The user has a brief window to react; beyond that time, Lucas responds by sending a sticker that mocks Camille.
+
+    - At this point, you can either laugh about it or ask if Camille is okay with that.
+
+    - In the second case, Léa admits her fault, and Lucas calls us killjoys. Léa feels regret and begins to question things; she deletes the video, but it’s too late, Lucas has already made a meme.
+
+5.  
